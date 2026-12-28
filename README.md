@@ -1,4 +1,4 @@
-# GeoSentry-AI
+# UrjaSaathi
 
 Dark-themed React dashboard for reviewing geospatial hotspot detections across India.
 
