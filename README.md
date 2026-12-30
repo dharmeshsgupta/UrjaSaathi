@@ -1,7 +1,7 @@
 # UrjaSaathi
 
 it denotes the feature for energy saving.
-Dark-themed React dashboard for reviewing geospatial hotspot detections across India.
+Dark-themed React dashboard for a reviewing geospatial hotspot detections across India.
 
 ## Requirements
 
